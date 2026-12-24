@@ -1,3 +1,39 @@
 *{
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
+
+
+#navbar{
+    background-color: rgb(237, 234, 234);
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    font-size: 32px;
+}
+
+.button{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+}
+
+.button1{
+    height: 150px;
+    width: 150px;
+    background-color: white;
+}
+
+.input{
+    height: 150px;
+    display: flex;
+    justify-content: center;
+}
+
+.bar{
+    height: 30px;
+}
+
